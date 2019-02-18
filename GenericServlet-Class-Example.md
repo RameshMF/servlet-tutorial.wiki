@@ -43,7 +43,8 @@ Let's first add servlet 4.0.1 dependency to our pom.xml:
 </project>
 ```
 ### Step 2: Create HelloWorldServlet which extends GenericServlet
-Let's see the simple example of servlet by inheriting the GenericServlet class.Note that we are using @WebServlet annotation to create Servlet component.
+Let's see the simple example of servlet by inheriting the GenericServlet class. Note that we are using getServletName() and getInitParameter() GenericServlet APIs within this example.
+
 ```java
 package net.javaguides.servlet.tutorial.genericservlet;
 
@@ -54,9 +55,13 @@ import javax.servlet.GenericServlet;
 import javax.servlet.ServletException;
 import javax.servlet.ServletRequest;
 import javax.servlet.ServletResponse;
+import javax.servlet.annotation.WebInitParam;
 import javax.servlet.annotation.WebServlet;
 
-@WebServlet(name = "HelloWorld", urlPatterns = "/hello")
+@WebServlet(name = "HelloWorld", initParams = {
+    @WebInitParam(name = "username", value = "Ramesh"),
+    @WebInitParam(name = "password", value = "Pass@123")
+}, urlPatterns = "/hello")
 public class HelloWorldServlet extends GenericServlet {
 
     private static final long serialVersionUID = 1 L;
@@ -68,6 +73,11 @@ public class HelloWorldServlet extends GenericServlet {
         printWriter.print("<html>");
         printWriter.print("<body>");
         printWriter.print("<h1>Hello World GenericServlet Class Example</h1>");
+        printWriter.print("<p> Servlet name :: " + getServletName() + "</p>");
+        printWriter
+            .print("<p> Servlet username init parameter :: " + getInitParameter("username") + "</p>");
+        printWriter
+            .print("<p> Servlet password init parameter :: " + getInitParameter("password") + "</p>");
         printWriter.print("<a href=\"http://www.javaguides.net\">Java Guides</a>");
         printWriter.print("</body>");
         printWriter.print("</html>");
@@ -75,8 +85,8 @@ public class HelloWorldServlet extends GenericServlet {
     }
 }
 ```
-
-Step 3: Demo
+Note that we are using @WebServlet annotation to create Servlet component.
+### Step 3: Demo
 Let's deploy above servlet into a servlet container, for example, Tomcat 8. Once tomcat server is up and running without any errors then hit http://localhost:8080/java-servlet-tutorial/hello URL in a browser. You can see below web page on the browser:
 
 diagram here
