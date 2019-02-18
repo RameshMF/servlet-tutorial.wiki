@@ -1,3 +1,5 @@
+In this example, we will discuss how to @MultipartConfig annotation to handle file upload through a servlet.
+
 The @MultipartConfig annotation, when specified on a Servlet, indicates that the request it expects is of type multipart/form-data. The HttpServletRequest object of the corresponding servlet must make available the mime attachments via the getParts and getPart methods to iterate over the various mime attachments.
 
 ## The @MultipartConfig annotation attributes
