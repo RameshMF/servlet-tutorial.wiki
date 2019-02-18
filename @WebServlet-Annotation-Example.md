@@ -34,8 +34,8 @@ Let me list out all the attributes used to configure servlet using WebServlet an
 
 The urlPatterns or the value attribute on the annotation MUST be present. All other attributes are optional with default settings.
 
-## @WebServlet Annotation Examples
-Let's develop a complete example to demonstrate the usage of WebServlet annotation.
+## @WebServlet Annotation Example
+Let's develop a complete example to demonstrate the usage of WebServlet annotation. Classes annotated with @WebServlet class MUST extend the javax.servlet.http.HttpServlet class.
 
 ### Step 1: Add serlvet dependency to pom.xml
 Let's first add servlet 4.0.1 dependency to our pom.xml:
@@ -225,3 +225,5 @@ public class HttpServletExample extends HttpServlet {
     }
 }
 ```
+## Reference
+* https://docs.oracle.com/javaee/7/api/javax/servlet/annotation/WebServlet.html
