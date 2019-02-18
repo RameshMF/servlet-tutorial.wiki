@@ -1,4 +1,4 @@
-In this example, we will see how to GenericServlet class with an example. GenericServlet class defines a generic, protocol-independent servlet. It means GenericServlet class can handle any type of request so it is protocol-independent.
+In this example, we will see how to use GenericServlet class with an example. GenericServlet class defines a generic, protocol-independent servlet. It means GenericServlet class can handle any type of request so it is protocol-independent.
 
 ## GenericServlet Class Diagram
 The below diagram shows that the GenericServlet class implements the Servlet and ServletConfig interfaces.
