@@ -18,17 +18,10 @@ diagram here
 
 From Servlet 4.0.1, the Servlet interface provides below list of methods:
 * void	destroy() - Called by the servlet container to indicate to a servlet that the servlet is being taken out of service.
-* String	getInitParameter(String name) - Returns a String containing the value of the named initialization parameter, or null if the parameter does not exist.
-* Enumeration<String>	getInitParameterNames() - Returns the names of the servlet's initialization parameters as an Enumeration of String objects, or an empty Enumeration if the servlet has no initialization parameters.
-* ServletConfig	getServletConfig() - Returns this servlet's ServletConfig object.
-* ServletContext	getServletContext() - Returns a reference to the ServletContext in which this servlet is running.
+* ServletConfig	getServletConfig() - Returns a ServletConfig object, which contains initialization and startup parameters for this servlet.
 * String	getServletInfo() - Returns information about the servlet, such as author, version, and copyright.
-* String	getServletName() - Returns the name of this servlet instance.
-* void	init() - A convenience method which can be overridden so that there's no need to call super.init(config).
 * void	init(ServletConfig config) - Called by the servlet container to indicate to a servlet that the servlet is being placed into service.
-* void	log(String msg) - Writes the specified message to a servlet log file, prepended by the servlet's name.
-* void	log(String message, Throwable t) - Writes an explanatory message and a stack trace for a given Throwable exception to the servlet log file, prepended by the servlet's name.
-* abstract void	service(ServletRequest req, ServletResponse res) - Called by the servlet container to allow the servlet to respond to a request.
+* void	service(ServletRequest req, ServletResponse res) - Called by the servlet container to allow the servlet to respond to a request.
 
 ## Servlet interface example
 Let's add servlet 4.0.1 dependency to pom.xml:
