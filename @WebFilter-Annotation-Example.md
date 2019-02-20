@@ -126,7 +126,7 @@ public class AuthFilter implements Filter {
 ```
 Let's discuss how to use @WebFilter annotation with servlets.
 
-```
+
 ### Register a filter for a specific servlet
 Let's register single servlet using servletNames attribute:
 ```java
