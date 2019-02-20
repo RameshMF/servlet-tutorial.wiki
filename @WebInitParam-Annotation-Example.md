@@ -20,7 +20,7 @@ Sr.No.	Attribute & Description
 ## @WebInitParam Annotation Example
 Let's develop a complete example to demonstrate the usage of WebInitParam annotation.
 
-Step 1: Add servlet dependency to pom.xml
+### Add servlet dependency to pom.xml
 Let's first add servlet 4.0.1 dependency to our pom.xml:
 ```xml
 <project
@@ -54,7 +54,7 @@ Let's first add servlet 4.0.1 dependency to our pom.xml:
     </build>
 </project>
 ```
-Step 2: Define Servlet and Initialize Parameters using @WebInitParam Annotation
+### Example 1: Define Servlet and Initialize Parameters using @WebInitParam Annotation
 The following example describes how to use @WeInitParam annotation along with @WebServlet annotation. It is a simple servlet that displays the user firstName and lastName which are taken from the init parameters.
 ```java
 package net.javaguides.servlet.tutorial.httpservlet;
@@ -101,7 +101,7 @@ Let's run above servlet in web container will result following web page in brows
 
 diagram here
 
-Step32: Define Filter and Initialize Parameters using @WebInitParam Annotation
+### Example 2: Define Filter and Initialize Parameters using @WebInitParam Annotation
 The following example describes how to use @WeInitParam annotation along with @WebFilter annotation: 
 ```java
 @WebFilter(
