@@ -1,4 +1,5 @@
-In this post, we will demonstrate the usage of the HttpServlet class provided doGet() method with an example. the doGet() method is called by the server (via the service method) to allow a servlet to handle a GET request.
+In this post, we will demonstrate the usage of the HttpServlet class provided doGet() method with an example. the doGet() method is called by the server (via the service method) to allow a servlet to handle a GET request. Generally, we use 
+ the doGet() method for getting the information from the server.
 
 ## Add servlet dependency to pom.xml or classpath
 Let's add servlet 4.0.1 dependency to pom.xml:
