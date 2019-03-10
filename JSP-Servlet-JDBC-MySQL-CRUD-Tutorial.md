@@ -19,15 +19,17 @@ diagram here
 * Servlet API - 2.5
 * MySQL - mysql-connector-java-8.0.13.jar
 ## Development Steps
-* Create an Eclipse Dynamic Web Project
-* Add Dependencies
-* Project Structure
-* MySQL Database Setup
-* Create a JavaBean - User.java
-* Create a UserDAO.java
-* Create a UserServlet.java
-* Create a user-form.jsp
-* Create a user-list.jsp
+1. Create an Eclipse Dynamic Web Project
+2. Add Dependencies
+3. Project Structure
+4. MySQL Database Setup
+5. Create a JavaBean - User.java
+6. Create a UserDAO.java
+7. Create a UserServlet.java
+8. Creating User Listing JSP Page - user-list.jsp
+9. Create a User Form JSP Page - user-form.jsp
+10. Creating Error JSP page
+11. Deploying and Testing the Application
 Demo
 ## 1. Create an Eclipse Dynamic Web Project
 ## 4. MySQL Database Setup
@@ -528,7 +530,27 @@ The above page acts for both functionalities to create a new User and Edit the s
 
 diagram here
 
-## 10. Demo
+## 10. Creating Error JSP page
+Here’s the code of the Error.jsppage which simply shows the exception message:
+```jsp
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8" isErrorPage="true" %>
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" 
+	"http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<title>Error</title>
+</head>
+<body>
+	<center>
+		<h1>Error</h1>
+		<h2><%=exception.getMessage() %><br/> </h2>
+	</center>	
+</body>
+</html>
+```
+
+## 11. Deploying and Testing the Application
 It's time to see a demo of the above User Management web application. Deploy this web application in tomcat server.
 Type the following URL in your web browser to access the User Management application:
 http://localhost:8080/jsp-servlet-jdbc-mysql-crud-example/
