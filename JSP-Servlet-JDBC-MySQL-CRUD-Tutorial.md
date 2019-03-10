@@ -19,15 +19,15 @@ diagram here
 * Servlet API - 2.5
 * MySQL - mysql-connector-java-8.0.13.jar
 ## Development Steps
-Create an Eclipse Dynamic Web Project
-Add Dependencies
-Project Structure
-MySQL Database Setup
-Create a JavaBean - User.java
-Create a UserDAO.java
-Create a UserServlet.java
-Create a user-form.jsp
-Create a user-list.jsp
+* Create an Eclipse Dynamic Web Project
+* Add Dependencies
+* Project Structure
+* MySQL Database Setup
+* Create a JavaBean - User.java
+* Create a UserDAO.java
+* Create a UserServlet.java
+* Create a user-form.jsp
+* Create a user-list.jsp
 Demo
 ## 1. Create an Eclipse Dynamic Web Project
 ## 4. MySQL Database Setup
